@@ -1,0 +1,13 @@
+SurveyYear,ColumnNumber,Issue,Affected
+2020,35,Hours outside 0–24; set to blank,3
+2020,39,Hours outside 0–24; set to blank,2
+2020,37,Hours outside 0–24; set to blank,1
+2020,44,Repeated option in paired headers; count category once per opportunity,1507
+2020,50,Repeated option in paired headers; count category once per opportunity,1507
+2020,56,Repeated option in paired headers; count category once per opportunity,1507
+2020,56,Response options mismatch; exclude both columns of pair from rankings,1507
+2020,58,Repeated option in paired headers; count category once per opportunity,1507
+2020,58,Response options mismatch; exclude both columns of pair from rankings,1507
+2020,60,Response options mismatch; exclude both columns of pair from rankings,1507
+2021,38,Complete day total differs from 24 by more than 0.01 hours; retained (rounding/response discrepancy),3
+2021,43,Complete day total differs from 24 by more than 0.01 hours; retained (rounding/response discrepancy),8
